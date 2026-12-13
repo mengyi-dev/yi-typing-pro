@@ -1,6 +1,7 @@
 src-tauri
 node_modules
 .git
+docs
 .env.local
 .env
 *.log
