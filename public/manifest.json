@@ -1,0 +1,10 @@
+{
+  "name": "Angkor Key Quest · អក្សរលឿនអង្គរ",
+  "short_name": "Angkor Key Quest",
+  "description": "100% original local-storage 8-bit Cambodian typing game with 8 unlockable hero skins, 10 pixel playgrounds, English & Khmer Unicode NiDA typing, and official Cambodia Flag certificates.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1021",
+  "theme_color": "#0b1021",
+  "orientation": "landscape"
+}

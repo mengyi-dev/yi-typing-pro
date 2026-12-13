@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets (NEVER commit!)
+.env
+.env.*
+.vercel/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+*.exe
+*.msi
+*.nsis
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

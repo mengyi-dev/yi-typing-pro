@@ -1,0 +1,27 @@
+{
+  "name": "angkor-key-quest",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Original 100% local/offline-capable Cambodian 8-bit pixel typing game with 8 unlockable hero skins, 10 playgrounds, English & Khmer Unicode NiDA typing, and Cambodia Flag certificates.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@tauri-apps/api": "^2.13.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
